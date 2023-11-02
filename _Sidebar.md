@@ -5,11 +5,11 @@ Hier kan je mijn schetsen zien voor mijn praatplaat! En ook een spinnenweb-diagr
 
 ***
  
-Spinnenweb-diagram
+[Spinnenweb-diagram](https://github.com/moonlightlizaa/choices-choices-schets-je-ontwikkeling/wiki/Schets-je-ontwikkeling-%F0%9F%92%97#spinnenweb-diagram)
 
 Praatplaat Schetsen
 
-Uiteindelijke praatplaat
+[Praatplaat](https://github.com/moonlightlizaa/choices-choices-schets-je-ontwikkeling/wiki/Schets-je-ontwikkeling-%F0%9F%92%97#praatplaat)
 
 
 ***
