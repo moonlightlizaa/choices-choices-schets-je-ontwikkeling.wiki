@@ -1,6 +1,7 @@
 # Spinnenweb Diagram
 
-Ik heb als eerst een spinnenweb diagram gemaakt met waar ik vind dat ik sta op dit moment. (vlak voor midterm assessments)
+Ik heb als eerst een spinnenweb diagram gemaakt met waar ik vind dat ik sta op dit moment. (vlak voor midterm assessments) 
+Het doel is om aan het eind van het semester allemaal gevuld te hebben. 
 
 ![IMG_3517](https://github.com/moonlightlizaa/choices-choices-schets-je-ontwikkeling/assets/106411511/e8e1e649-c3ba-4e3a-9458-4ebbdeea5da7)
 
